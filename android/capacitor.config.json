@@ -1,0 +1,19 @@
+{
+  "appId": "com.peder.iptv",
+  "appName": "Peder IPTV",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http"
+  },
+  "android": {
+    "path": "native",
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "SystemBars": {
+      "hidden": true,
+      "insetsHandling": "disable",
+      "style": "DARK"
+    }
+  }
+}

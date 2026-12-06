@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080, user-scalable=no">
+  <title>Peder IPTV</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app">
+    <div id="screens"></div>
+    <div id="layer"></div>
+    <div id="busy" class="hidden">
+      <div class="busy-box"><div class="spinner"></div><div class="busy-text"></div></div>
+    </div>
+    <div id="toast" class="hidden"></div>
+  </div>
+
+  <!-- Plain scripts (no modules, no build step). Code targets Chromium 68 = webOS TV 5.x. -->
+  <script src="js/util.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/screens/login.js"></script>
+  <script src="js/screens/home.js"></script>
+  <script src="js/screens/browse.js"></script>
+  <script src="js/screens/details.js"></script>
+  <script src="js/screens/lists.js"></script>
+  <script src="js/screens/settings.js"></script>
+  <script src="js/webos-media.js"></script>
+  <script src="js/mp4-subs.js"></script>
+  <script src="js/screens/player.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

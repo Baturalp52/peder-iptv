@@ -1,0 +1,19 @@
+{
+  "name": "peder-iptv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple, big-text IPTV app for LG webOS TVs (Xtream Codes login or M3U playlist).",
+  "scripts": {
+    "start": "node tools/dev-server.js",
+    "chrome": "node tools/open-chrome.js",
+    "check": "node tools/check-compat.js",
+    "icons": "node tools/make-icons.js",
+    "package": "npm run check && ares-package app -o dist",
+    "tv:install": "ares-install --device tv dist/com.peder.iptv_1.0.0_all.ipk",
+    "tv:launch": "ares-launch --device tv com.peder.iptv",
+    "tv:debug": "ares-inspect --device tv --app com.peder.iptv --open",
+    "tv": "npm run package && npm run tv:install && npm run tv:launch",
+    "android": "npm run check && cd android && npm run build",
+    "android:install": "cd android && npm run install-apk"
+  }
+}
