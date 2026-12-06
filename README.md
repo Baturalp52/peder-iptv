@@ -2,6 +2,8 @@
 
 A simple, big-text IPTV app for an LG TV, made so that older people can use it with the normal remote.
 
+![Peder IPTV home screen](docs/home.png)
+
 Target TV:
 
 ```
